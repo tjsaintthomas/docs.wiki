@@ -59,3 +59,5 @@ Hello
     console.log('Something', something);
   }
   ```
+
+> **_NOTE:_**  The note content.
