@@ -61,6 +61,7 @@ Hello
   ```
 
 > **_NOTE:_**  The note content.
+> This is more content
 
 ---
 **NOTE**
