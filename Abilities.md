@@ -59,7 +59,7 @@ Hello
 * Item
 
 # 1. Ability
-    # 1.a Sub Ability
-        # 1.a.a Sub Sub Ability
-    # 1.b Another Sub
+    # 1. Sub Ability
+        # 1. Sub Sub Ability
+    # 2. Another Sub
 
