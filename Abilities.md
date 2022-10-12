@@ -36,11 +36,6 @@ Hello
 
 ### Balzack
 
-1. Hello
-
-2. Goodbye
-  2.1 Maybe
-
 # Ordered list
 
 # 1. Step 1
@@ -51,17 +46,4 @@ Hello
 # A. Step 3.1
 # B. Step 3.2
 # C. Step 3.3   
-* Item
-    - First Subitem
-    - Second Subitem
-* Item
-    - Subitem
-    - Subitem
-* Item
-
- 1. Level 1
-  1. Level 2
-   1. Level 3
-    1. Level 4
-     1. Level 5
 
