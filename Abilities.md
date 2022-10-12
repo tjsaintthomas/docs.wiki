@@ -60,8 +60,8 @@ Hello
   }
   ```
 
-> **_NOTE:_**  The note content.
-> This is more content
+> **_NOTE:_**  The note content. This is more content. This is more content. This is more content This is more contentThis is more content
+
 
 ---
 **NOTE**
