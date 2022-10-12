@@ -18,13 +18,13 @@
 <details>
   <summary>Click me</summary>
   
-  ### Heading
+  Heading
   1. Foo
   2. Bar
      * Baz
      * Qux
 
-  ### Some Code
+  Some Code
   ```js
   function logSomething(something) {
     console.log('Something', something);
