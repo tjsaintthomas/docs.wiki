@@ -75,3 +75,6 @@ Box made with Triple Backticks
 ```
 
 > :warning: **If you are using mobile browser**: Be very careful here! Be very careful here!  Be very careful here!  Be very careful here! Be very careful here! 
+
+> **NOTE**
+> This is a note
