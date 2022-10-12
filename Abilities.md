@@ -71,7 +71,7 @@ It works with almost all markdown flavours (the below blank line matters).
 ---
 
 ```
-:warning: Box made with Triple Backticks with was oakdhv sdkvh paoschanspdvi hspidg p;sodvps dovhsdpiv 
+Box made with Triple Backticks
 ```
 
-> :warning: **If you are using mobile browser**: Be very careful here!
+> :warning: **If you are using mobile browser**: Be very careful here! Be very careful here!  Be very careful here!  Be very careful here! Be very careful here! 
