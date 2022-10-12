@@ -52,3 +52,10 @@ Hello
             <title>Test</title>
           </head>
 
+
+  Some Code
+  ```c#
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
