@@ -51,8 +51,8 @@ Hello
     # 3. Step 3.3
 
 * Item
-    -First Subitem
-    -Second Subitem
+    - First Subitem
+    - Second Subitem
 * Item
     - Subitem
     - Subitem
