@@ -50,12 +50,12 @@ Hello
     # 2. Step 3.2
     # 3. Step 3.3
 
-# * Item
+* Item
     -First Subitem
     -Second Subitem
-# * Item
+* Item
     - Subitem
     - Subitem
-# * Item
+* Item
 
 
