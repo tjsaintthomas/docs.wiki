@@ -61,3 +61,10 @@ Hello
   ```
 
 > **_NOTE:_**  The note content.
+
+---
+**NOTE**
+
+It works with almost all markdown flavours (the below blank line matters).
+
+---
