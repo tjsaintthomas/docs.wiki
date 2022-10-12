@@ -43,14 +43,14 @@ Hello
 
 # Ordered list
 
-## 1. Step 1
-# A. Step 1.1
+### 1. Step 1
+## A. Step 1.1
 # A1 Step 1.1.A
-## 2. Step 2
-## 3. Step 3
-# A. Step 3.1
-# B. Step 3.2
-# C. Step 3.3
+### 2. Step 2
+### 3. Step 3
+## A. Step 3.1
+## B. Step 3.2
+## C. Step 3.3
 
 * Item
     - First Subitem
